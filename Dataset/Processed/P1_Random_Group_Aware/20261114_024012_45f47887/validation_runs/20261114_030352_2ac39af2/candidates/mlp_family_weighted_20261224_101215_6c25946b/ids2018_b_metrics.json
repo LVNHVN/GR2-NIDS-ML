@@ -1,0 +1,167 @@
+{
+  "partition": "IDS2018-B",
+  "B_previously_seen_for_baseline": true,
+  "not_independent_blind_holdout": true,
+  "no_training_or_tuning_on_B": true,
+  "B_sha256": "ff4f4ba4e3bd4bef8003d35775786bc23c79b389e479f50058308205f18e2ca0",
+  "threshold": 0.5,
+  "candidate_model_sha256": "796c9f0c3958308a57cd76a62900888c415c815491be341652936538f0fc84ee",
+  "candidate": {
+    "metrics": {
+      "rows": 1077065,
+      "TN": 994681,
+      "FP": 9305,
+      "FN": 67495,
+      "TP": 5584,
+      "accuracy": 0.9286951112514101,
+      "attack_precision": 0.3750419772986769,
+      "attack_recall": 0.07641045991324458,
+      "attack_f1": 0.12695525645689343,
+      "normal_f1": 0.9628296329135857,
+      "macro_f1": 0.5448924446852396,
+      "fpr": 0.00926805752271446,
+      "fnr": 0.9235895400867554
+    },
+    "per_attack_recall": {
+      "Brute Force -Web": {
+        "support": 224,
+        "correct": 102,
+        "recall": 0.45535714285714285
+      },
+      "Brute Force -XSS": {
+        "support": 78,
+        "correct": 45,
+        "recall": 0.5769230769230769
+      },
+      "Infilteration": {
+        "support": 72746,
+        "correct": 5421,
+        "recall": 0.07451956121298765
+      },
+      "SQL Injection": {
+        "support": 31,
+        "correct": 16,
+        "recall": 0.5161290322580645
+      }
+    }
+  },
+  "reference_models": {
+    "P1_mlp": {
+      "metrics": {
+        "rows": 1077065,
+        "TN": 975448,
+        "FP": 28538,
+        "FN": 56523,
+        "TP": 16556,
+        "accuracy": 0.9210251934655754,
+        "attack_precision": 0.3671441876968111,
+        "attack_recall": 0.22654935070266424,
+        "attack_f1": 0.28019936872212775,
+        "normal_f1": 0.958220630396418,
+        "macro_f1": 0.6192099995592729,
+        "fpr": 0.028424699149191324,
+        "fnr": 0.7734506492973358
+      },
+      "per_attack_recall": {
+        "Brute Force -Web": {
+          "support": 224,
+          "correct": 0,
+          "recall": 0.0
+        },
+        "Brute Force -XSS": {
+          "support": 78,
+          "correct": 0,
+          "recall": 0.0
+        },
+        "Infilteration": {
+          "support": 72746,
+          "correct": 16556,
+          "recall": 0.2275863965029005
+        },
+        "SQL Injection": {
+          "support": 31,
+          "correct": 0,
+          "recall": 0.0
+        }
+      }
+    },
+    "weighted_mlp_4x": {
+      "metrics": {
+        "rows": 1077065,
+        "TN": 996258,
+        "FP": 7728,
+        "FN": 55648,
+        "TP": 17431,
+        "accuracy": 0.9411586115972573,
+        "attack_precision": 0.6928335784411145,
+        "attack_recall": 0.23852269461815295,
+        "attack_f1": 0.35487285978949085,
+        "normal_f1": 0.9691734779842521,
+        "macro_f1": 0.6620231688868715,
+        "fpr": 0.00769731848850482,
+        "fnr": 0.761477305381847
+      },
+      "per_attack_recall": {
+        "Brute Force -Web": {
+          "support": 224,
+          "correct": 2,
+          "recall": 0.008928571428571428
+        },
+        "Brute Force -XSS": {
+          "support": 78,
+          "correct": 0,
+          "recall": 0.0
+        },
+        "Infilteration": {
+          "support": 72746,
+          "correct": 17428,
+          "recall": 0.23957330987270778
+        },
+        "SQL Injection": {
+          "support": 31,
+          "correct": 1,
+          "recall": 0.03225806451612903
+        }
+      }
+    },
+    "domain_adapt_candidate": {
+      "metrics": {
+        "rows": 1077065,
+        "TN": 996203,
+        "FP": 7783,
+        "FN": 69305,
+        "TP": 3774,
+        "accuracy": 0.9284277179186029,
+        "attack_precision": 0.3265553344293502,
+        "attack_recall": 0.05164274278520505,
+        "attack_f1": 0.08918190840776974,
+        "normal_f1": 0.9627503148112534,
+        "macro_f1": 0.5259661116095116,
+        "fpr": 0.00775210012888626,
+        "fnr": 0.9483572572147949
+      },
+      "per_attack_recall": {
+        "SQL Injection": {
+          "support": 31,
+          "correct": 5,
+          "recall": 0.16129032258064516
+        },
+        "Brute Force -Web": {
+          "support": 224,
+          "correct": 124,
+          "recall": 0.5535714285714286
+        },
+        "Brute Force -XSS": {
+          "support": 78,
+          "correct": 43,
+          "recall": 0.5512820512820513
+        },
+        "Infilteration": {
+          "support": 72746,
+          "correct": 3602,
+          "recall": 0.04951474995188739
+        }
+      }
+    }
+  }
+}

@@ -14,6 +14,7 @@ __pycache__/
 !/Dataset/Processed/P1_Random_Group_Aware/20261114_024012_45f47887/validation_runs/20261114_030352_2ac39af2/*_selected_pipeline.joblib
 !/Dataset/Processed/P2_Day_Disjoint/20261115_031802_3c13ca17/validation_runs/20261115_102529_6dbf209b/*_selected_model.joblib
 !/Dataset/Processed/P2_Day_Disjoint/20261115_031802_3c13ca17/validation_runs/20261115_102529_6dbf209b/*_selected_pipeline.joblib
+!/Dataset/Processed/P1_Random_Group_Aware/20261114_024012_45f47887/validation_runs/20261114_030352_2ac39af2/candidates/mlp_family_weighted_20261224_101215_6c25946b/candidate_pipeline.joblib
 /Dataset/Processed/**/*.npy
 /Dataset/Processed/IDS2018_AB/*/A_feature_hashes.bin
 /Dataset/Processed/IDS2018_A_Evaluation/*/A_dedup_mask.bin

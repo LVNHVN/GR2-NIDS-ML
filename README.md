@@ -6,7 +6,8 @@ phân loại luồng thành **bình thường** (`Normal`) hoặc **tấn công*
 
 Tài liệu và mã nguồn trình bày quá trình từ tám tệp CSV CICIDS2017 đến
 **10 mô hình ứng viên**: năm thuật toán được huấn luyện theo hai phương án
-chia dữ liệu P1 và P2, sau đó được so sánh trên dữ liệu IDS2018.
+chia dữ liệu P1 và P2, sau đó được so sánh trên dữ liệu IDS2018. Nhánh MLP
+được tiếp tục nghiên cứu với trọng số theo họ tấn công.
 
 ## Quy trình
 
@@ -19,6 +20,8 @@ chia dữ liệu P1 và P2, sau đó được so sánh trên dữ liệu IDS2018
 4. **So sánh:** tổng hợp cấu hình, chỉ số và ma trận nhầm lẫn của các ứng viên.
 5. **Sàng lọc trên IDS2018:** chuẩn bị dữ liệu, loại nhóm đặc trưng trùng
    tập huấn luyện và đánh giá cả 10 mô hình trên cùng các dòng hợp lệ.
+6. **MLP trọng số theo họ:** huấn luyện ứng viên bằng P1 Train và một phần
+   IDS2018, rồi đánh giá trên phần IDS2018 còn lại.
 
 CICIDS2017 sau xử lý có **2.572.640 dòng, 82 cột**: 78 đặc trưng số và bốn
 cột thông tin nguồn, ngày thu thập và nhãn.
@@ -41,6 +44,10 @@ Trên 15.730.719 dòng IDS2018 được dùng chung để sàng lọc, P1 MLP đ
 Macro-F1 **63,40%**, Recall tấn công **23,61%** và FPR **2,14%**. Đây là
 phép đánh giá thăm dò trên dữ liệu đã được xem, không phải kiểm thử mù.
 
+Ứng viên MLP trọng số theo họ đạt Macro-F1 **96,91%** trên phần IDS2018 còn
+lại sau lọc nhóm train; Recall riêng Infilteration là **10,50%**. Đây là tập
+khác với tập sàng lọc và không phải đánh giá mù trên ngày hoàn toàn mới.
+
 ## Tài liệu và kết quả
 
 [**Đọc quy trình CICIDS2017 P1/P2**](./Research_Process/CICIDS2017_P1_P2/README.md)
@@ -59,3 +66,6 @@ quy trình.
 
 [**Đọc quy trình sàng lọc trên IDS2018**](./Research_Process/IDS2018_10_Model_Screen/README.md)
 để xem cách chuẩn bị dữ liệu, so sánh 10 mô hình và phân tích theo họ tấn công.
+
+[**Đọc huấn luyện và đánh giá MLP trọng số theo họ**](./Research_Process/Family_Weighted_MLP/README.md)
+để xem cấu hình, kết quả validation và các giới hạn của phép đánh giá.
