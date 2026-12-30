@@ -51,7 +51,7 @@ def _default_run_dir(protocol: str = "P1") -> Path:
     if protocol == "P1":
         return latest_p1_validation_run_dir()
     config = _protocol_config(protocol)
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[3]
     return (
         project_root
         / "Dataset"
@@ -87,7 +87,7 @@ def _load_context(
     if current_p1_run:
         resolved_run = run_dir.resolve()
         source_dir = resolved_run.parent.parent
-        p1_root = Path(__file__).resolve().parents[1] / "Dataset" / "Processed" / "P1_Random_Group_Aware"
+        p1_root = Path(__file__).resolve().parents[3] / "Dataset" / "Processed" / "P1_Random_Group_Aware"
         if resolved_run.parent.name != "validation_runs" or source_dir.parent != p1_root.resolve():
             raise ValueError("P1 Validation run is outside the P1 split directory.")
         source_run_id = source_dir.name
@@ -166,7 +166,7 @@ def _run_artifact_path(run_dir: Path, stored_path: Any, expected_name: str) -> P
 def latest_p1_validation_run_dir(
     source_run_dir: Path | None = None,
 ) -> Path:
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[3]
     p1_root = project_root / "Dataset" / "Processed" / "P1_Random_Group_Aware"
     if not p1_root.is_dir():
         raise FileNotFoundError(f"Missing P1 split directory: {p1_root}")

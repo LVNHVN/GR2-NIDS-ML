@@ -70,9 +70,8 @@ trận nhầm lẫn được trình bày ở notebook so sánh.
 
 ## Tệp mã và kết quả
 
-- [support](./support/) chứa bản sao 13 mô-đun chia tập, xác thực và huấn
-  luyện. Khi thực thi, notebook sử dụng các mô-đun tương ứng trong
-  [Notebooks](../../Notebooks/); thư mục bản sao phục vụ đọc mã.
+- [support](./support/) chứa 13 mô-đun chia tập, xác thực và huấn luyện
+  được các notebook sử dụng.
 - Trong mỗi thư mục kết quả P1/P2, `*_validation_selection.json` ghi kết quả
   chọn cấu hình, `*_selected_training.json` ghi thông tin huấn luyện,
   `*_test_metrics.json` ghi chỉ số kiểm thử và `*.joblib` là mô hình đã lưu.

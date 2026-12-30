@@ -271,7 +271,7 @@ VALIDATION_HASH_KEY = f"{42:016x}"
 def create_internal_validation_split(
     protocol: str, *, p1_run_dir: Path | None = None
 ) -> dict:
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[3]
     source = _load_protocol(protocol, project_root, p1_run_dir)
     source_run_dir = source["source_run_dir"]
     source_manifest = source["source_manifest"]

@@ -65,7 +65,7 @@ def _load_context(validation_run_dir: Path) -> dict:
     if not split_manifest_path.is_file():
         raise FileNotFoundError(f"Không tìm thấy split manifest: {split_manifest_path}")
     split_manifest = _read_json(split_manifest_path)
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[3]
     expected_root = (project_root / "Dataset" / "Processed" / "P2_Day_Disjoint").resolve()
     if (
         source_dir.parent.resolve() != expected_root
@@ -152,7 +152,7 @@ def _load_context(validation_run_dir: Path) -> dict:
 def latest_validation_run_dir(
     required_artifacts: tuple[str, ...] = (),
 ) -> Path:
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[3]
     p2_root = project_root / "Dataset" / "Processed" / "P2_Day_Disjoint"
     if not p2_root.is_dir():
         raise FileNotFoundError(f"Không tìm thấy thư mục P2: {p2_root}")
