@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+
+/docs/
+
+/Dataset/CIC-IDS-2017/
+/Dataset/CSE-CIC-IDS-2018 Dataset/
+
+/Dataset/Processed/.staging/
+/Dataset/Processed/**/*.csv.gz
+
+/Dataset/Processed/**/*.joblib
+!/Dataset/Processed/P1_Random_Group_Aware/20261114_024012_45f47887/validation_runs/20261114_030352_2ac39af2/*_selected_model.joblib
+!/Dataset/Processed/P1_Random_Group_Aware/20261114_024012_45f47887/validation_runs/20261114_030352_2ac39af2/*_selected_pipeline.joblib
+!/Dataset/Processed/P2_Day_Disjoint/20261115_031802_3c13ca17/validation_runs/20261115_102529_6dbf209b/*_selected_model.joblib
+!/Dataset/Processed/P2_Day_Disjoint/20261115_031802_3c13ca17/validation_runs/20261115_102529_6dbf209b/*_selected_pipeline.joblib
+/Dataset/Processed/**/*.npy
+/Dataset/Processed/IDS2018_AB/*/A_feature_hashes.bin
+/Dataset/Processed/IDS2018_A_Evaluation/*/A_dedup_mask.bin
+/Dataset/Processed/IDS2018_A_Evaluation/*/*.tmp
+/Dataset/Processed/**/*.sqlite
+**/training_cache/
+**/p2_logistic_training_cache/
+/AppOutput/
+/nids_app/settings.json
+
+# Local runtime and experiment logs
+/logs/
+/Dataset/Processed/**/*.log
