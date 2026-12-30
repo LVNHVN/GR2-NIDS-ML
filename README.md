@@ -1,12 +1,12 @@
 # NIDS-ML
 
-Dự án nghiên cứu phát hiện xâm nhập mạng bằng học máy trên bộ dữ liệu
-**CICIDS2017**. Mỗi bản ghi mô tả một luồng mạng; mô hình phân loại luồng
-thành **bình thường** (`Normal`) hoặc **tấn công** (`Attack`).
+Dự án nghiên cứu phát hiện xâm nhập mạng bằng học máy trên các bộ dữ liệu
+**CICIDS2017 và CSE-CIC-IDS2018**. Mỗi bản ghi mô tả một luồng mạng; mô hình
+phân loại luồng thành **bình thường** (`Normal`) hoặc **tấn công** (`Attack`).
 
 Tài liệu và mã nguồn trình bày quá trình từ tám tệp CSV CICIDS2017 đến
 **10 mô hình ứng viên**: năm thuật toán được huấn luyện theo hai phương án
-chia dữ liệu P1 và P2.
+chia dữ liệu P1 và P2, sau đó được so sánh trên dữ liệu IDS2018.
 
 ## Quy trình
 
@@ -17,8 +17,10 @@ chia dữ liệu P1 và P2.
 3. **Huấn luyện:** chọn cấu hình trên tập xác thực, huấn luyện lại trên toàn
    bộ tập huấn luyện và đánh giá trên tập kiểm thử.
 4. **So sánh:** tổng hợp cấu hình, chỉ số và ma trận nhầm lẫn của các ứng viên.
+5. **Sàng lọc trên IDS2018:** chuẩn bị dữ liệu, loại nhóm đặc trưng trùng
+   tập huấn luyện và đánh giá cả 10 mô hình trên cùng các dòng hợp lệ.
 
-Bộ dữ liệu sau xử lý có **2.572.640 dòng, 82 cột**: 78 đặc trưng số và bốn
+CICIDS2017 sau xử lý có **2.572.640 dòng, 82 cột**: 78 đặc trưng số và bốn
 cột thông tin nguồn, ngày thu thập và nhãn.
 
 ## Kết quả kiểm thử
@@ -35,6 +37,10 @@ Recall tấn công đo tỷ lệ dòng tấn công được phát hiện; Macro-
 F1 của hai lớp. XGBoost đạt Macro-F1 cao nhất trong các ứng viên P1;
 Decision Tree đạt cao nhất trong các ứng viên P2.
 
+Trên 15.730.719 dòng IDS2018 được dùng chung để sàng lọc, P1 MLP đạt
+Macro-F1 **63,40%**, Recall tấn công **23,61%** và FPR **2,14%**. Đây là
+phép đánh giá thăm dò trên dữ liệu đã được xem, không phải kiểm thử mù.
+
 ## Tài liệu và kết quả
 
 [**Đọc quy trình CICIDS2017 P1/P2**](./Research_Process/CICIDS2017_P1_P2/README.md)
@@ -50,3 +56,6 @@ P1 và P2 cho riêng yếu tố ngày.
 Các tệp CSV thô, dữ liệu đã xử lý và tập dữ liệu nén không nằm trong kho mã;
 những kết quả nhỏ, thông tin cấu hình và mô hình được liên kết trong tài liệu
 quy trình.
+
+[**Đọc quy trình sàng lọc trên IDS2018**](./Research_Process/IDS2018_10_Model_Screen/README.md)
+để xem cách chuẩn bị dữ liệu, so sánh 10 mô hình và phân tích theo họ tấn công.

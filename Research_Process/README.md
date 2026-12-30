@@ -1,7 +1,7 @@
-# Quy trình CICIDS2017
+# Quy trình nghiên cứu
 
-Thư mục này trình bày quá trình từ dữ liệu CSV CICIDS2017 đến 10 mô hình
-ứng viên theo hai phương án chia P1 và P2.
+Thư mục này trình bày quá trình xây dựng 10 mô hình CICIDS2017 và so sánh
+chúng trên dữ liệu IDS2018.
 
 **[Xem tài liệu CICIDS2017 P1/P2](./CICIDS2017_P1_P2/README.md)** để đọc:
 
@@ -12,3 +12,7 @@ Thư mục này trình bày quá trình từ dữ liệu CSV CICIDS2017 đến 1
 
 Mỗi notebook có phần giải thích, mã và kết quả đã lưu; tài liệu quy trình liên
 kết đến các báo cáo kiểm tra, chỉ số đánh giá và mô hình tương ứng.
+
+**[Xem sàng lọc 10 mô hình trên IDS2018](./IDS2018_10_Model_Screen/README.md)**
+để theo dõi bước chuẩn bị dữ liệu, phép so sánh chung và phân tích kết quả
+theo họ tấn công.
